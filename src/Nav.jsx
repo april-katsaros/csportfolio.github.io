@@ -1,8 +1,8 @@
 function Nav({tabsList}) {
   const tabs = tabsList.map(tab => {
     return (
-      <li key={tab} className="px-8 text-center">
-        <a href="">{tab}</a>
+      <li key={tab} className="text-center">
+        <a href={createId(tab)} className="px-4 hover:font-extrabold">{tab}</a>
       </li>
     );
   });
@@ -17,6 +17,10 @@ function Nav({tabsList}) {
       </nav>
     </>
   );
+}
+
+function createId(tab) {
+	return '#' + tab.toLowerCase().replace(' ', '-');
 }
 
 export default Nav

@@ -5,7 +5,7 @@ import linkedin from './assets/linkedin.svg'
 
 function AboutMe() {
   return (
-  <>
+  <div id="about-me" className="scroll-mt-48 md:scroll-mt-32">
     <h1 className="text-6xl m-8 font-[Roboto_Mono] text-center">April Katsaros</h1>
     <h2 className="text-4xl font-[Roboto_Mono] text-center">Full-Stack Developer</h2>
     {/* https://medium.com/@replynamanjain/tailwind-css-targeting-child-elements-b60c0ca11652 */}
