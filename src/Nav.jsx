@@ -8,8 +8,8 @@ function Nav({tabsList}) {
   });
   return (
     <>
-      <nav className="rounded-4xl bg-slate-800 opacity-90 m-2 w-4/5 sticky top-2">
-        <ul className="flex flex-row text-white justify-center content-around object-contain p-4 ">
+      <nav className="w-full bg-slate-800 sm:px-9 sticky top-4 z-50 rounded-full">
+        <ul className="flex flex-row text-nowrap text-white justify-center content-around object-contain p-4 ">
           {tabs}
         </ul>
       </nav>

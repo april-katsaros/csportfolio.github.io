@@ -6,8 +6,8 @@ import linkedin from './assets/linkedin.svg'
 function AboutMe() {
   return (
   <>
-    <h1 className="text-6xl">April Katsaros</h1>
-    <h2 className="text-4xl">Full-Stack Developer</h2>
+    <h1 className="text-6xl m-8 font-[Roboto_Mono]">April Katsaros</h1>
+    <h2 className="text-4xl font-[Roboto_Mono]">Full-Stack Developer</h2>
     {/* https://medium.com/@replynamanjain/tailwind-css-targeting-child-elements-b60c0ca11652 */}
     <div className="flex flex-row [&_a]:m-6">
       <a href="https://gitlab.com/april.katsaros"><img src={gitlab} alt="gitlab" className="w-10"/></a>
