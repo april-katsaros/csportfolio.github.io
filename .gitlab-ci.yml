@@ -1,9 +1,17 @@
-# The Docker image that will be used to build your app
-image: node:22-bookworm-slim
-create-pages:
-  pages:
-    # The folder that contains the files to be exposed at the Page URL
-    publish: public
+stages:
+  - build
+  - deploy
+
+default:
+  image: node:22-bookworm-slim
+  cache:  # Cache modules in between jobs
+    key: $CI_COMMIT_REF_SLUG
+    paths:
+      - .npm/
+
+build:
+  stage:
+    build
   rules:
     # This ensures that only pushes to the default branch will trigger
     # a pages deploy
@@ -12,4 +20,23 @@ create-pages:
   before_script:
     - npm ci
   script:
-    - npm run build
+    - npm install && npm run build
+  artifacts:
+    when: on_success
+    paths:
+      - "./dist"
+
+create-pages:
+  stage: deploy
+  rules:
+    - if: $CI_COMMIT_REF_NAME == 'production'
+  dependencies:
+    - build
+  pages:
+    # The folder that contains the files to be exposed at the Page URL
+    publish: public
+  script:
+    - cp -r dist/ public/
+  artifacts:
+    paths:
+      - "public/"
