@@ -1,34 +1,15 @@
-stages:
-  - build
-  - deploy
-
-default:
-  image: node:22-bookworm-slim
-  cache:  # Cache modules in between jobs
-    key: $CI_COMMIT_REF_SLUG
-    paths:
-      - .npm/
-
-build-frontend:
-  stage:
-    build
+# The Docker image that will be used to build your app
+image: node:22-bookworm-slim
+create-pages:
+  pages:
+    # The folder that contains the files to be exposed at the Page URL
+    publish: public
   rules:
+    # This ensures that only pushes to the default branch will trigger
+    # a pages deploy
     - if: $CI_COMMIT_REF_NAME == 'production'
+  # Functions that should be executed before the build script is run
+  before_script:
+    - npm ci
   script:
-    - npm install && npm run build
-  artifacts:
-    when: on_success
-    paths:
-      - "./dist"
-
-pages:
-  stage: deploy
-  rules:
-    - if: $CI_COMMIT_REF_NAME == 'production'
-  dependencies:
-    - build-frontend
-  script:
-    - cp -r dist/ public/
-  artifacts:
-    paths:
-      - "public/"
+    - npm run build
