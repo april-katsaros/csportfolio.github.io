@@ -13,7 +13,12 @@ build:
   stage:
     build
   rules:
+    # This ensures that only pushes to the default branch will trigger
+    # a pages deploy
     - if: $CI_COMMIT_REF_NAME == 'production'
+  # Functions that should be executed before the build script is run
+  before_script:
+    - npm ci
   script:
     - npm install && npm run build
   artifacts:
