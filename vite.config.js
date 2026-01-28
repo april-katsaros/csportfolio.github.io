@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  base: "/csportfolio.github.io"
+  base: "/april-csportfolio"
 })
