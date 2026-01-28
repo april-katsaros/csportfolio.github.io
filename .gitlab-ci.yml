@@ -9,7 +9,7 @@ default:
     paths:
       - .npm/
 
-build-frontend:
+build:
   stage:
     build
   rules:
@@ -21,12 +21,15 @@ build-frontend:
     paths:
       - "./dist"
 
-pages:
+create-pages:
   stage: deploy
   rules:
     - if: $CI_COMMIT_REF_NAME == 'production'
   dependencies:
-    - build-frontend
+    - build
+  pages:
+    # The folder that contains the files to be exposed at the Page URL
+    publish: public
   script:
     - cp -r dist/ public/
   artifacts:
