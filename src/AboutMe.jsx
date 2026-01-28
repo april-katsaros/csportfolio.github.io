@@ -14,7 +14,10 @@ function AboutMe() {
       <a href="https://github.com/april-katsaros"><img src={github} alt="github" className="w-10"/></a>
       <a href="https://www.linkedin.com/in/april-katsaros-9aa02a294/"><img src={linkedin} alt="github" className="w-10"/></a>
     </div>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    <p className="md:mx-42 text-center">
+      Hello! I am a passionate full-stack developer who is eager to learn and improve my skills through challenging, enriching experiences.
+      When I'm not coding, you can find me playing or developing games, creating art (3D modeling, pixel art, traditional art), or crocheting!
+    </p>
     {/* <img src={profilePic} alt="April's profile picture" className="rounded-4xl w-48"/> */}
   </>
   );
