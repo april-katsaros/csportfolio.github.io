@@ -52,29 +52,24 @@ function Projects() {
 
   const projectCards = projectList.map(project => {
     return (
-      <div className="m-8 p-8 bg-slate-800 rounded-2xl h-128 drop-shadow-xl/50">
-        <h3 className="text-3xl">{project.title}</h3>
-        <p>{project.description}</p>
-        <a href={project.link} target="_blank">{project.link}</a>
-      </div>
+      <ProjectCard
+        key={project.title}
+        title={project.title}
+        image={Object.values(project.image)}
+        description={project.description}
+        tagList={project.tags}
+        link={project.link}
+      ></ProjectCard>
     )
   });
 
   return (
-    <div id="projects" className="w-8/10 scroll-mt-48 md:scroll-mt-32">
+    <>
       <h3 className="text-2xl">Projects</h3>
-      <Slide 
-        slidesToScroll={1}
-        slidesToShow={1}
-        infinite={true}
-        arrows={true}
-        autoplay={true}
-        canSwipe={true}
-        duration={5000}
-      >
-        {projects}
-      </Slide>  
-    </div>
+      <div id="projects" className="flex flex-row flex-wrap place-content-center gap-x-12 w-8/10 scroll-mt-48 md:scroll-mt-32">
+        { projectCards }
+      </div>
+    </>
   );
 };
 
