@@ -1,9 +1,11 @@
-// import profilePic from './assets/profilePic.webp';
-import gitlab from './assets/gitlab.svg'
-import github from './assets/github.svg'
-import linkedin from './assets/linkedin.svg'
+// // import profilePic from './assets/profilePic.webp';
+import gitlab from './assets/icons/links/gitlab.svg';
+import github from './assets/icons/links/github.svg';
+import linkedin from './assets/icons/links/linkedin.svg';
 
 function AboutMe() {
+
+
   return (
   <div id="about-me" className="scroll-mt-48 md:scroll-mt-32">
     <h1 className="text-6xl font-[Inter] m-8 text-center">April Katsaros</h1>
