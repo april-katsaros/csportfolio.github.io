@@ -5,6 +5,11 @@ import Projects from './Projects.jsx'
 import Skills from './Skills.jsx'
 import ContactMe from './ContactMe.jsx'
 import Footer from './Footer.jsx'
+import { createTheme, MantineProvider } from '@mantine/core';
+
+const theme = createTheme({
+  
+});
 
 function App() {
   // List of tabs to be shown in the nav bar
@@ -14,6 +19,7 @@ function App() {
   // List of projects to be displayed in the Projects component
 
   return (
+    <MantineProvider theme={theme}>
     <div className="flex flex-col justify-center items-center gap-12">
       <Nav tabsList={tabsList}></Nav>
           <AboutMe></AboutMe>
@@ -22,6 +28,7 @@ function App() {
           <ContactMe></ContactMe>
       <Footer></Footer>
     </div>
+    </MantineProvider>
   )
 }
 
