@@ -1,5 +1,4 @@
 import 'react-slideshow-image/dist/styles.css';
-import { Slide } from "react-slideshow-image";
 import ProjectCard from './ProjectCard';
 import fireworks from './assets/fireworks.webp'
 import mtlCrime from './assets/mtlCrime.webp'
