@@ -16,7 +16,7 @@ function Projects() {
                   "C#",
                   "MonoGame",
                   ".NET",
-                  "JUnit"
+                  "MSTest"
                 ],
                 image: {fireworks},
                 link: "https://github.com/april-katsaros/fireworks"
